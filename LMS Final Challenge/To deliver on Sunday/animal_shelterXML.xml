@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="animal.xsl"?>
+<?xml-stylesheet type="text/xsl" href="volunteer.xsl"?>
+<animal_shelter>
+    <blog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="animal_shelterXSD.xsd"/>
+    <pets>
+        <!--PERROS-->
+        <dogs>
+            <dog type="adoption" code="101"> <!-- type="adoption", "fostering" or "both" -->
+                <picture src="../img/mascotas/perros/perro1.jpg"/>
+                <name>Yako</name>
+                <breed>Mix</breed> <!-- default: "Mix" -->
+                <gender>Male</gender> <!-- Male, Female -->
+                <age>8</age>
+                <availability>true</availability> <!-- true, false -->                             
+            </dog>
+            <dog type="adoption" code="102"> <!-- type="adoption", "fostering" or "both" -->
+                <picture src="../img/mascotas/perros/perro2.jpg"/>
+                <name>Kira</name>
+                <breed>Mix</breed> <!-- default: "Mix" -->
+                <gender>Female</gender> <!-- Male, Female -->
+                <age>5</age>
+                <availability>true</availability>
+            </dog>
+            <dog type="both" code="103"> <!-- type="adoption", "fostering" or "both" -->
+                <picture src="../img/mascotas/perros/perro3.jpeg"/>
+                <name>Kora</name>
+                <breed>German Shepherd</breed> <!-- default: "Mix" -->
+                <gender>Female</gender> <!-- Male, Female -->
+                <age>4</age>
+                <availability>false</availability>
+            </dog>
+            <dog type="both" code="104"> <!-- type="adoption", "fostering" or "both" -->
+                <picture src="../img/mascotas/perros/perro4.jpg"/>
+                <name>Ron</name>
+                <breed>Mix</breed> <!-- default: "Mix" -->
+                <gender>Male</gender> <!-- Male, Female -->
+                <age>7</age>
+                <availability>true</availability>
+            </dog>
+            <dog type="fostering" code="105"> <!-- type="adoption", "fostering" or "both" -->
+                <picture src="../img/mascotas/perros/perro5.jpg"/>
+                <name>Dobbie</name>
+                <breed>Labrador</breed> <!-- default: "Mix" -->
+                <gender>Male</gender> <!-- Male, Female -->
+                <age>2</age>
+                <availability>false</availability>
+            </dog>
+            <dog type="adoption" code="106"> <!-- type="adoption", "fostering" or "both" -->
+                <picture src="../img/mascotas/perros/perro6.jpg"/>
+                <name>Koko</name>
+                <breed>Lillipup</breed> <!-- default: "Mix" -->
+                <gender>Male</gender> <!-- Male, Female -->
+                <age>10</age>
+                <availability>true</availability>
+            </dog>           
+        </dogs>
+        <!--GATOS-->
+        <cats>
+            <cat type="adoption" code="107"> <!-- type="adoption", "fostering" or "both" -->
+                <picture src="../img/mascotas/gatos/gato1.jpg"/>
+                <name>Nene</name>
+                <breed>Tuxedo</breed> <!-- default: "Mix" -->
+                <gender>Male</gender> <!-- Male, Female -->
+                <age>1</age>
+                <availability>true</availability>
+            </cat>
+            <cat type="adoption" code="108"> <!-- type="adoption", "fostering" or "both" -->
+                <picture src="../img/mascotas/gatos/gato2.jpg"/>
+                <name>Chalestin</name>
+                <breed>Orange</breed> <!-- default: "Mix" -->
+                <gender>Male</gender> <!-- Male, Female -->
+                <age>3</age>
+                <availability>true</availability>
+            </cat>
+            <cat type="fostering" code="109"> <!-- type="adoption", "fostering" or "both" -->
+                <picture src="../img/mascotas/gatos/gato3.jpeg"/>
+                <name>Kenya</name>
+                <breed>Calico</breed> <!-- default: "Mix" -->
+                <gender>Female</gender> <!-- Male, Female -->
+                <age>1</age>
+                <availability>true</availability>
+            </cat>
+            <cat type="both" code="110"> <!-- type="adoption", "fostering" or "both" -->
+                <picture src="../img/mascotas/gatos/gato4.jpg"/>
+                <name>Rubi</name>
+                <breed>Tuxedo</breed> <!-- default: "Mix" -->
+                <gender>Female</gender> <!-- Male, Female -->
+                <age>4</age>
+                <availability>false</availability>
+            </cat>
+            <cat type="adoption" code="111"> <!-- type="adoption", "fostering" or "both" -->
+                <picture src="../img/mascotas/gatos/gato5.jpg"/>
+                <name>Xira</name>
+                <breed>Tuxedo</breed> <!-- default: "Mix" -->
+                <gender>Female</gender> <!-- Male, Female -->
+                <age>3</age>
+                <availability>true</availability>
+            </cat>
+            <cat type="fostering" code="112"> <!-- type="adoption", "fostering" or "both" -->
+                <picture src="../img/mascotas/gatos/gato6.jpg"/>
+                <name>Noctis</name>
+                <breed>Black</breed> <!-- default: "Mix" -->
+                <gender>Male</gender> <!-- Male, Female -->
+                <age>7</age>
+                <availability>true</availability>
+            </cat>
+        </cats>    
+    </pets>
+    <!--VOLUNTARIOS-->
+    <volunteers>
+        <volunteer type="adoption"> <!-- type="adoption", "fostering" or "both" -->           
+            <username>xabitxu</username>
+            <name>Xabier</name>
+            <gender>Male</gender> <!-- Male, Female, Other -->
+            <age>18</age> <!-- Between 20-50 -->
+            <address>Astrabu</address>
+            <interested>Cats</interested> <!-- Dogs, Cats, Both -->
+        </volunteer>
+        <volunteer type="both"> <!-- type="adoption", "fostering" or "both" -->
+            <username>jago158</username>
+            <name>Jagoba</name>
+            <gender>Male</gender> <!-- Male, Female, Other -->
+            <age>18</age>
+            <address>Berango</address>
+            <interested>Both</interested> <!-- Dogs, Cats, Both -->
+        </volunteer>
+        <volunteer type="both"> <!-- type="adoption", "fostering" or "both" -->
+            <username>alex435</username>
+            <name>Alex</name>
+            <gender>Male</gender> <!-- Male, Female, Other -->
+            <age>25</age>
+            <address>Erandio</address>
+            <interested>Both</interested> <!-- Dogs, Cats, Both -->
+            <fostering>Dobbie</fostering> <!-- Optional when type="both" or "fostering" max 3 -->
+            <fostering>Kora</fostering> <!-- Optional when type="both" or "fostering" max 3 -->
+        </volunteer>
+        <volunteer type="fostering"> <!-- type="adoption", "fostering" or "both" -->
+            <username>bolibic</username>
+            <name>Victor</name>
+            <gender>Male</gender> <!-- Male, Female, Other -->
+            <age>18</age>
+            <address>Leioa</address>
+            <interested>Cats</interested> <!-- Dogs, Cats, Both -->
+            <fostering>Rubi</fostering> <!-- Optional when type="both" or "fostering" max 3 -->
+        </volunteer>       
+    </volunteers>
+</animal_shelter>
